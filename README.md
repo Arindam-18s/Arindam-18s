@@ -2,7 +2,7 @@
 ### About Me
 - Masters in Computer Applications(MCA) Student @ Techno India University Kolkata | **CGPA: 8.82**
 - I Have Expertise in  DSA, Machine Learning, Deep Learning, Full Stack Dev. and Business Analytics
-- Data Science Intern @ ISI Kolkata
+- Ex-Data Science Intern @ ISI Kolkata
 
 ### 🛠️ Tech Stack
 * **Languages:** `Python` `JavaScript` `Java` `C` `SQL` `HTML/CSS`
